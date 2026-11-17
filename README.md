@@ -114,4 +114,4 @@
 
 
 ## 🔥 My contribution streak
-<a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-9m8ugfa77-denvercoder1.vercel.app?user=guillermocr221&theme=dark&hide_border=true" alt="GitHub Streak" /></a>
+<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=guillermocr221&theme=modern-lilac2&short_numbers=true&hide_total_contributions=true" alt="GitHub Streak" /></a>
