@@ -3,7 +3,7 @@
   <img
     src="https://media.giphy.com/media/SWYwxRDFcRuRSneRHF/giphy.gif"
     width="100%"
-    alt="Banner de perfil"
+    alt="Banner de perfil personalizado"
   />
 </div>
 
