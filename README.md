@@ -15,7 +15,7 @@
 
 ## 💫 About Me:
 
-🎓 Studying: Software Engineering @ UNMSM (Peru), turning theory into real products.<br>
+🎓 Degree: Software Engineering @ UNMSM (Peru), turning theory into real products.<br>
 💼 Working: Software Engineer @ Digrafic, building remotely since 2026.<br>
 🚀 Current quest: Leveling up in React while getting deeper into backend architecture.<br>
 📱 What I build: Web apps and mobile apps, from the interface to the logic behind it.<br>
